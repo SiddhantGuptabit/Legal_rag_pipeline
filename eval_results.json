@@ -1,0 +1,520 @@
+{
+  "n_queries": 10,
+  "precision_at_3": 0.8,
+  "avg_answer_quality": 0.85,
+  "page_accuracy": 0.8,
+  "avg_confidence": 0.303,
+  "refusal_rate": 0.0,
+  "per_query": [
+    {
+      "id": "Q01",
+      "question": "What is the notice period in the NDA signed with Vendor X?",
+      "category": "Notice Period",
+      "answer": "Based on NDA_VendorX_2023.txt (Page 3), Section 2.3 The Receiving Party shall protect the Confidential Informati:\n\nThe notice period is 90) days written notice.\n\nRelevant clause: \"ate of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered\"",
+      "sources": [
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 1,
+          "chunk": "NON-DISCLOSURE AGREEMENT\nDocument Reference: NDA-2023-VX-001\nDate: January 15, 2023\n\nPARTIES\nThis Non-Disclosure Agreement (\"Agreement\") is entered into as of January 15, 2023, between:\nAcme Technologies Pvt. Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 14, Connaught Place, New Delhi - 110001 (\"Disclosing Party\")\nAND\nVendor X Solutions Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 88, MG Road, Bangalore ",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.1539,
+            "bm25": 0.7533,
+            "hybrid": 0.0163,
+            "rerank": 0.5663
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 3,
+          "chunk": "mation, but in no event less than reasonable care.\n\n3. TERM AND NOTICE PERIOD\n3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered office of the other party.\n3.3 Upon termination or expiration of",
+          "section": "2.3 The Receiving Party shall protect the Confidential Informati",
+          "_scores": {
+            "dense": 0.1081,
+            "bm25": 0.6109,
+            "hybrid": 0.0159,
+            "rerank": 0.3159
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 10,
+          "chunk": "ate this DPA.\n9.3 Provisions regarding confidentiality, data deletion, and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Meera Iyer\nDesignation: Chief Privacy Officer\nDate: June 1, 2023\n\nFor Vendor Z Analytics",
+          "section": "9.2 Notice Period: Either party may terminate this DPA upon sixt",
+          "_scores": {
+            "dense": 0.0709,
+            "bm25": 0.3358,
+            "hybrid": 0.0155,
+            "rerank": 0.3155
+          }
+        }
+      ],
+      "confidence": 0.443,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.002
+    },
+    {
+      "id": "Q02",
+      "question": "What is the limitation of liability amount in the NDA with Vendor X?",
+      "category": "Liability Cap",
+      "answer": "Based on NDA_VendorX_2023.txt (Page 3), Section 2.3 The Receiving Party shall protect the Confidential Informati:\n\nThe limitation of liability clause states: \"CONSEQUENTIAL, OR PUNITIVE DAMAGES.\n5.2 The total cumulative liability of either party arising out of or relating to this Agreement shall not exceed INR 25,00,000 (Indian Rupees Twenty-Five Lakhs Only).\n5.3 This limitation of liability shall apply regardless of the form of action, whether in contract, tort, or otherwise.\n\n6. GOVERNING LAW AND DISPUT\"",
+      "sources": [
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 6,
+          "chunk": "itation of liability shall apply regardless of the form of action, whether in contract, tort, or otherwise.\n\n6. GOVERNING LAW AND DISPUTE RESOLUTION\n6.1 This Agreement shall be governed by and construed in accordance with the laws of India.\n6.2 Any disputes arising under this Agreement shall be subject to the exclusive jurisdiction of the courts in New Delhi.\n6.3 The parties agree to attempt in good faith to resolve any dispute through mediation before initiating legal proceedings.\n\n7. GENERAL P",
+          "section": "5.3 This limi",
+          "_scores": {
+            "dense": 0.1748,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.2664
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 1,
+          "chunk": "NON-DISCLOSURE AGREEMENT\nDocument Reference: NDA-2023-VX-001\nDate: January 15, 2023\n\nPARTIES\nThis Non-Disclosure Agreement (\"Agreement\") is entered into as of January 15, 2023, between:\nAcme Technologies Pvt. Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 14, Connaught Place, New Delhi - 110001 (\"Disclosing Party\")\nAND\nVendor X Solutions Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 88, MG Road, Bangalore ",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.105,
+            "bm25": 0.7132,
+            "hybrid": 0.0157,
+            "rerank": 0.2657
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 3,
+          "chunk": "mation, but in no event less than reasonable care.\n\n3. TERM AND NOTICE PERIOD\n3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered office of the other party.\n3.3 Upon termination or expiration of",
+          "section": "2.3 The Receiving Party shall protect the Confidential Informati",
+          "_scores": {
+            "dense": 0.122,
+            "bm25": 0.7947,
+            "hybrid": 0.0161,
+            "rerank": 0.0161
+          }
+        }
+      ],
+      "confidence": 0.187,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q03",
+      "question": "What is the notice period for termination for convenience in the Master Service Agreement with Vendor Y?",
+      "category": "Notice Period",
+      "answer": "Based on MSA_VendorY_2023.txt (Page 4), Section 2.3 Payment Terms: All invoices are due a:\n\nThe notice period is eighty (180) days prior written notice.\n\nRelevant clause: \"Convenience: Either party may terminate this Agreement for convenience by providing one hundred and eighty (180) days prior written notice to the other party.\n3.4 Termination for Cause: Either party may terminate this Agreement immediatel\"",
+      "sources": [
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 4,
+          "chunk": "and payable within thirty (30) days of the invoice date. Late payments shall accrue interest at 18% per annum.\n2.4 Annual Price Escalation: The monthly retainer shall be subject to an annual escalation of up to 8% at the start of each contract year.\n\n3. TERM AND TERMINATION\n3.1 Initial Term: This Agreement shall commence on April 1, 2023, and shall continue for an initial period of two (2) years (\"Initial Term\").\n3.2 Renewal: This Agreement shall automatically renew for successive one-year perio",
+          "section": "2.3 Payment Terms: All invoices are due a",
+          "_scores": {
+            "dense": 0.1193,
+            "bm25": 1.0,
+            "hybrid": 0.0159,
+            "rerank": 0.3159
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 7,
+          "chunk": "l Data outside India without the prior written consent of the Controller.\n6.2 Any approved cross-border transfers shall be subject to appropriate safeguards as required under applicable data protection law, including Standard Contractual Clauses where applicable.\n6.3 The Processor shall promptly inform the Controller if it is unable to comply with transfer restrictions.\n\n7. AUDIT RIGHTS\n7.1 The Controller shall have the right to audit the Processor's data processing activities upon thirty (30) d",
+          "section": "6.1 The Processor shall not transfer Personal",
+          "_scores": {
+            "dense": 0.1291,
+            "bm25": 0.6483,
+            "hybrid": 0.0158,
+            "rerank": 0.3158
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 10,
+          "chunk": "ate this DPA.\n9.3 Provisions regarding confidentiality, data deletion, and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Meera Iyer\nDesignation: Chief Privacy Officer\nDate: June 1, 2023\n\nFor Vendor Z Analytics",
+          "section": "9.2 Notice Period: Either party may terminate this DPA upon sixt",
+          "_scores": {
+            "dense": 0.1073,
+            "bm25": 0.4179,
+            "hybrid": 0.0153,
+            "rerank": 0.3153
+          }
+        }
+      ],
+      "confidence": 0.198,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q04",
+      "question": "What is the aggregate liability cap in the Vendor Y service agreement?",
+      "category": "Liability Cap",
+      "answer": "Based on MSA_VendorY_2023.txt (Page 6), Section 4.3 Service Provider grants Client a non-exclusive, non-transfer:\n\nThe limitation of liability clause states: \"EGATE LIABILITY CAP: The total aggregate liability of Service Provider to Client arising out of or in connection with this Agreement shall not exceed INR 2,00,00,000 (Indian Rupees Two Crores Only) or the total fees paid by Client in the twelve months preceding the claim, whichever is lower.\n5.3 The limitations in this Section 5 shall apply notw\"",
+      "sources": [
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 6,
+          "chunk": "'s business operations.\n\n5. LIMITATION OF LIABILITY\n5.1 EXCLUSION OF CONSEQUENTIAL DAMAGES: IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR LOSS OF PROFITS, LOSS OF BUSINESS, OR ANY OTHER CONSEQUENTIAL, INCIDENTAL, OR INDIRECT DAMAGES.\n5.2 AGGREGATE LIABILITY CAP: The total aggregate liability of Service Provider to Client arising out of or in connection with this Agreement shall not exceed INR 2,00,00,000 (Indian Rupees Two Crores Only) or the total fees paid by Client in the twelve m",
+          "section": "4.3 Service Provider grants Client a non-exclusive, non-transfer",
+          "_scores": {
+            "dense": 0.1846,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.5664
+          }
+        },
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 1,
+          "chunk": "MASTER SERVICE AGREEMENT\nDocument Reference: MSA-2023-VY-007\nDate: March 10, 2023\n\nPARTIES\nThis Master Service Agreement (\"Agreement\") is made and entered into as of March 10, 2023, between:\nAcme Technologies Pvt. Ltd. (\"Client\"), having its principal place of business at 14, Connaught Place, New Delhi - 110001\nAND\nVendor Y Infrastructure Services Pvt. Ltd. (\"Service Provider\"), having its principal place of business at 22, Bandra Kurla Complex, Mumbai - 400051\n\nRECITALS\nWHEREAS, Client desires ",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.1169,
+            "bm25": 0.5136,
+            "hybrid": 0.0161,
+            "rerank": 0.5661
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 7,
+          "chunk": "l Data outside India without the prior written consent of the Controller.\n6.2 Any approved cross-border transfers shall be subject to appropriate safeguards as required under applicable data protection law, including Standard Contractual Clauses where applicable.\n6.3 The Processor shall promptly inform the Controller if it is unable to comply with transfer restrictions.\n\n7. AUDIT RIGHTS\n7.1 The Controller shall have the right to audit the Processor's data processing activities upon thirty (30) d",
+          "section": "6.1 The Processor shall not transfer Personal",
+          "_scores": {
+            "dense": 0.0854,
+            "bm25": 0.3414,
+            "hybrid": 0.0156,
+            "rerank": 0.3156
+          }
+        }
+      ],
+      "confidence": 0.304,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q05",
+      "question": "Within how many hours must Vendor Z notify Acme of a data breach?",
+      "category": "Data Protection",
+      "answer": "Based on DPA_VendorZ_2023.txt (Page 4), Section 3.2 The Processor shall ensure that all p:\n\nBreach notification requirement: \"approved Sub-Processors.\n\n4. DATA BREACH NOTIFICATION\n4.1 The Processor shall notify the Controller without undue delay, and in any event within seventy-two (72) hours, after becoming aware of a Personal Data Breach.\n4.2 The notification shall include: (a) the nature of the breach, (b) categories and approximate numbe\"",
+      "sources": [
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 1,
+          "chunk": "DATA PROCESSING AND PRIVACY AGREEMENT\nDocument Reference: DPA-2023-VZ-003\nDate: June 1, 2023\n\nPARTIES\nThis Data Processing and Privacy Agreement (\"DPA\") is entered into between:\nAcme Technologies Pvt. Ltd. (\"Data Controller\"), incorporated under the Companies Act, 2013, having its registered office at 14, Connaught Place, New Delhi - 110001\nAND\nVendor Z Analytics Corp. (\"Data Processor\"), incorporated under the laws of Delaware, USA, with its Indian office at 5th Floor, DLF Cyber City, Gurgaon -",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.1721,
+            "bm25": 0.6601,
+            "hybrid": 0.0163,
+            "rerank": 0.5663
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 4,
+          "chunk": "personnel authorized to process Personal Data are bound by confidentiality obligations.\n3.3 The Processor shall implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk, including encryption of Personal Data at rest and in transit.\n3.4 The Processor shall not engage Sub-Processors without the prior written consent of the Controller. The Processor shall maintain a list of approved Sub-Processors.\n\n4. DATA BREACH NOTIFICATION\n4.1 The Process",
+          "section": "3.2 The Processor shall ensure that all p",
+          "_scores": {
+            "dense": 0.0997,
+            "bm25": 1.0,
+            "hybrid": 0.0161,
+            "rerank": 0.3161
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 10,
+          "chunk": "ate this DPA.\n9.3 Provisions regarding confidentiality, data deletion, and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Meera Iyer\nDesignation: Chief Privacy Officer\nDate: June 1, 2023\n\nFor Vendor Z Analytics",
+          "section": "9.2 Notice Period: Either party may terminate this DPA upon sixt",
+          "_scores": {
+            "dense": 0.1536,
+            "bm25": 0.538,
+            "hybrid": 0.016,
+            "rerank": 0.266
+          }
+        }
+      ],
+      "confidence": 0.462,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q06",
+      "question": "What is the monthly retainer fee in the Vendor Y MSA?",
+      "category": "Payment Terms",
+      "answer": "Based on MSA_VendorY_2023.txt (Page 1), Section PREAMBLE:\n\nRelevant payment terms: \"2. FEES AND PAYMENT\n2.1 Monthly Retainer: Client shall pay Service Provider a monthly retainer of INR 12,00,000 (Indian Rupees Twelve Lakhs) for the Base Services.\n2.2 Additional Services: Any services outside the Scope of Services shall be billed at INR 8,500 per hour per engineer.\n2.3 Pa\"",
+      "sources": [
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 1,
+          "chunk": "MASTER SERVICE AGREEMENT\nDocument Reference: MSA-2023-VY-007\nDate: March 10, 2023\n\nPARTIES\nThis Master Service Agreement (\"Agreement\") is made and entered into as of March 10, 2023, between:\nAcme Technologies Pvt. Ltd. (\"Client\"), having its principal place of business at 14, Connaught Place, New Delhi - 110001\nAND\nVendor Y Infrastructure Services Pvt. Ltd. (\"Service Provider\"), having its principal place of business at 22, Bandra Kurla Complex, Mumbai - 400051\n\nRECITALS\nWHEREAS, Client desires ",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.2049,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.5664
+          }
+        },
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 4,
+          "chunk": "and payable within thirty (30) days of the invoice date. Late payments shall accrue interest at 18% per annum.\n2.4 Annual Price Escalation: The monthly retainer shall be subject to an annual escalation of up to 8% at the start of each contract year.\n\n3. TERM AND TERMINATION\n3.1 Initial Term: This Agreement shall commence on April 1, 2023, and shall continue for an initial period of two (2) years (\"Initial Term\").\n3.2 Renewal: This Agreement shall automatically renew for successive one-year perio",
+          "section": "2.3 Payment Terms: All invoices are due a",
+          "_scores": {
+            "dense": 0.1376,
+            "bm25": 0.4665,
+            "hybrid": 0.016,
+            "rerank": 0.316
+          }
+        },
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 10,
+          "chunk": "3 The arbitration shall be conducted in English and the seat of arbitration shall be Mumbai.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Anita Desai\nDesignation: Chief Operating Officer\nDate: March 10, 2023\n\nFor Vendor Y Infrastructure Services Pvt. Ltd.:\nName: Vikram Mehta\nDesignation: Chief Executive Officer\nDate: March 10, 2023",
+          "section": "8.2 Disputes shall be resolved by arbitration in Mumbai under th",
+          "_scores": {
+            "dense": 0.1132,
+            "bm25": 0.4966,
+            "hybrid": 0.016,
+            "rerank": 0.266
+          }
+        }
+      ],
+      "confidence": 0.468,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.024
+    },
+    {
+      "id": "Q07",
+      "question": "How long does the data retention period last under the Vendor Z data processing agreement?",
+      "category": "Data Retention",
+      "answer": "Based on DPA_VendorZ_2023.txt (Page 10), Section 9.2 Notice Period: Either party may terminate this DPA upon sixt:\n\n\"and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall b\"",
+      "sources": [
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 1,
+          "chunk": "DATA PROCESSING AND PRIVACY AGREEMENT\nDocument Reference: DPA-2023-VZ-003\nDate: June 1, 2023\n\nPARTIES\nThis Data Processing and Privacy Agreement (\"DPA\") is entered into between:\nAcme Technologies Pvt. Ltd. (\"Data Controller\"), incorporated under the Companies Act, 2013, having its registered office at 14, Connaught Place, New Delhi - 110001\nAND\nVendor Z Analytics Corp. (\"Data Processor\"), incorporated under the laws of Delaware, USA, with its Indian office at 5th Floor, DLF Cyber City, Gurgaon -",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.2038,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.2664
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 10,
+          "chunk": "ate this DPA.\n9.3 Provisions regarding confidentiality, data deletion, and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Meera Iyer\nDesignation: Chief Privacy Officer\nDate: June 1, 2023\n\nFor Vendor Z Analytics",
+          "section": "9.2 Notice Period: Either party may terminate this DPA upon sixt",
+          "_scores": {
+            "dense": 0.1404,
+            "bm25": 0.6543,
+            "hybrid": 0.0159,
+            "rerank": 0.2659
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 7,
+          "chunk": "l Data outside India without the prior written consent of the Controller.\n6.2 Any approved cross-border transfers shall be subject to appropriate safeguards as required under applicable data protection law, including Standard Contractual Clauses where applicable.\n6.3 The Processor shall promptly inform the Controller if it is unable to comply with transfer restrictions.\n\n7. AUDIT RIGHTS\n7.1 The Controller shall have the right to audit the Processor's data processing activities upon thirty (30) d",
+          "section": "6.1 The Processor shall not transfer Personal",
+          "_scores": {
+            "dense": 0.098,
+            "bm25": 0.7723,
+            "hybrid": 0.0159,
+            "rerank": 0.0159
+          }
+        }
+      ],
+      "confidence": 0.195,
+      "grounding_score": 1.0,
+      "p3_hit": false,
+      "answer_quality": 0.0,
+      "page_accurate": false,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q08",
+      "question": "Which contracts contain a limitation of liability clause above 1 crore rupees?",
+      "category": "Cross-Document",
+      "answer": "Based on DPA_VendorZ_2023.txt (Page 7), Section 6.1 The Processor shall not transfer Personal:\n\nThe limitation of liability clause states: \"ase costs shall be borne by the Processor.\n\n8. LIMITATION OF LIABILITY\n8.1 In no event shall either party's aggregate liability under this DPA exceed INR 5,00,00,000 (Indian Rupees Five Crores Only).\n8.2 The Processor shall be liable for fines or penalties imposed by regulatory authorities to the extent such fines arise from the Processor's breac\"",
+      "sources": [
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 7,
+          "chunk": "l Data outside India without the prior written consent of the Controller.\n6.2 Any approved cross-border transfers shall be subject to appropriate safeguards as required under applicable data protection law, including Standard Contractual Clauses where applicable.\n6.3 The Processor shall promptly inform the Controller if it is unable to comply with transfer restrictions.\n\n7. AUDIT RIGHTS\n7.1 The Controller shall have the right to audit the Processor's data processing activities upon thirty (30) d",
+          "section": "6.1 The Processor shall not transfer Personal",
+          "_scores": {
+            "dense": 0.1385,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.1664
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 3,
+          "chunk": "mation, but in no event less than reasonable care.\n\n3. TERM AND NOTICE PERIOD\n3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered office of the other party.\n3.3 Upon termination or expiration of",
+          "section": "2.3 The Receiving Party shall protect the Confidential Informati",
+          "_scores": {
+            "dense": 0.1117,
+            "bm25": 0.8588,
+            "hybrid": 0.0161,
+            "rerank": 0.1661
+          }
+        },
+        {
+          "document": "MSA_VendorY_2023.txt",
+          "page": 6,
+          "chunk": "'s business operations.\n\n5. LIMITATION OF LIABILITY\n5.1 EXCLUSION OF CONSEQUENTIAL DAMAGES: IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR LOSS OF PROFITS, LOSS OF BUSINESS, OR ANY OTHER CONSEQUENTIAL, INCIDENTAL, OR INDIRECT DAMAGES.\n5.2 AGGREGATE LIABILITY CAP: The total aggregate liability of Service Provider to Client arising out of or in connection with this Agreement shall not exceed INR 2,00,00,000 (Indian Rupees Two Crores Only) or the total fees paid by Client in the twelve m",
+          "section": "4.3 Service Provider grants Client a non-exclusive, non-transfer",
+          "_scores": {
+            "dense": 0.09,
+            "bm25": 0.6365,
+            "hybrid": 0.0159,
+            "rerank": 0.1659
+          }
+        }
+      ],
+      "confidence": 0.135,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 0.5,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q09",
+      "question": "What is the term of the NDA with Vendor X?",
+      "category": "Contract Term",
+      "answer": "Based on NDA_VendorX_2023.txt (Page 1), Section PREAMBLE:\n\n\"hall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\"",
+      "sources": [
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 6,
+          "chunk": "itation of liability shall apply regardless of the form of action, whether in contract, tort, or otherwise.\n\n6. GOVERNING LAW AND DISPUTE RESOLUTION\n6.1 This Agreement shall be governed by and construed in accordance with the laws of India.\n6.2 Any disputes arising under this Agreement shall be subject to the exclusive jurisdiction of the courts in New Delhi.\n6.3 The parties agree to attempt in good faith to resolve any dispute through mediation before initiating legal proceedings.\n\n7. GENERAL P",
+          "section": "5.3 This limi",
+          "_scores": {
+            "dense": 0.1721,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.2664
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 1,
+          "chunk": "NON-DISCLOSURE AGREEMENT\nDocument Reference: NDA-2023-VX-001\nDate: January 15, 2023\n\nPARTIES\nThis Non-Disclosure Agreement (\"Agreement\") is entered into as of January 15, 2023, between:\nAcme Technologies Pvt. Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 14, Connaught Place, New Delhi - 110001 (\"Disclosing Party\")\nAND\nVendor X Solutions Ltd., a company incorporated under the Companies Act, 2013, having its registered office at 88, MG Road, Bangalore ",
+          "section": "PREAMBLE",
+          "_scores": {
+            "dense": 0.1477,
+            "bm25": 0.9636,
+            "hybrid": 0.0161,
+            "rerank": 0.2661
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 3,
+          "chunk": "mation, but in no event less than reasonable care.\n\n3. TERM AND NOTICE PERIOD\n3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered office of the other party.\n3.3 Upon termination or expiration of",
+          "section": "2.3 The Receiving Party shall protect the Confidential Informati",
+          "_scores": {
+            "dense": 0.069,
+            "bm25": 0.5829,
+            "hybrid": 0.0159,
+            "rerank": 0.0159
+          }
+        }
+      ],
+      "confidence": 0.184,
+      "grounding_score": 1.0,
+      "p3_hit": true,
+      "answer_quality": 1.0,
+      "page_accurate": false,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    },
+    {
+      "id": "Q10",
+      "question": "What is the notice period for termination in the DPA with Vendor Z?",
+      "category": "Notice Period",
+      "answer": "Based on DPA_VendorZ_2023.txt (Page 7), Section 6.1 The Processor shall not transfer Personal:\n\nThe notice period is 60) days written notice.\n\nRelevant clause: \"ata on behalf of the Controller.\n9.2 Notice Period: Either party may terminate this DPA upon sixty (60) days written notice. Termination of the Master Agreement shall automatically terminate this DPA.\n9.3 Provisions regardi\"",
+      "sources": [
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 10,
+          "chunk": "ate this DPA.\n9.3 Provisions regarding confidentiality, data deletion, and audit rights shall survive termination for a period of two (2) years.\n\n10. GOVERNING LAW\n10.1 This DPA shall be governed by the laws of India, including applicable data protection legislation.\n10.2 Any disputes shall be subject to the exclusive jurisdiction of the courts of New Delhi.\n\nSIGNATURES\nFor Acme Technologies Pvt. Ltd.:\nName: Meera Iyer\nDesignation: Chief Privacy Officer\nDate: June 1, 2023\n\nFor Vendor Z Analytics",
+          "section": "9.2 Notice Period: Either party may terminate this DPA upon sixt",
+          "_scores": {
+            "dense": 0.2094,
+            "bm25": 1.0,
+            "hybrid": 0.0164,
+            "rerank": 0.5664
+          }
+        },
+        {
+          "document": "DPA_VendorZ_2023.txt",
+          "page": 7,
+          "chunk": "l Data outside India without the prior written consent of the Controller.\n6.2 Any approved cross-border transfers shall be subject to appropriate safeguards as required under applicable data protection law, including Standard Contractual Clauses where applicable.\n6.3 The Processor shall promptly inform the Controller if it is unable to comply with transfer restrictions.\n\n7. AUDIT RIGHTS\n7.1 The Controller shall have the right to audit the Processor's data processing activities upon thirty (30) d",
+          "section": "6.1 The Processor shall not transfer Personal",
+          "_scores": {
+            "dense": 0.0986,
+            "bm25": 0.8226,
+            "hybrid": 0.0158,
+            "rerank": 0.3158
+          }
+        },
+        {
+          "document": "NDA_VendorX_2023.txt",
+          "page": 3,
+          "chunk": "mation, but in no event less than reasonable care.\n\n3. TERM AND NOTICE PERIOD\n3.1 This Agreement shall commence on the date first written above and shall remain in effect for a period of three (3) years from the date of execution.\n3.2 Notice Period: Either party may terminate this Agreement by providing ninety (90) days written notice to the other party. Such notice must be delivered via registered post or courier to the registered office of the other party.\n3.3 Upon termination or expiration of",
+          "section": "2.3 The Receiving Party shall protect the Confidential Informati",
+          "_scores": {
+            "dense": 0.101,
+            "bm25": 0.622,
+            "hybrid": 0.0158,
+            "rerank": 0.3158
+          }
+        }
+      ],
+      "confidence": 0.459,
+      "grounding_score": 1.0,
+      "p3_hit": false,
+      "answer_quality": 1.0,
+      "page_accurate": true,
+      "refusal_triggered": false,
+      "latency_s": 0.001
+    }
+  ]
+}
